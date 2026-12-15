@@ -1,0 +1,32 @@
+{
+  "name": "airportride",
+  "version": "1.0.0",
+  "description": "Plan rides to the airport: plan departure time, size vehicle, estimate typical fare, compare fare quotes, draft ride request, ride reminders.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://airport-ride.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/airportride-plugin",
+  "license": "MIT",
+  "keywords": [
+    "compare",
+    "departure",
+    "draft",
+    "estimate",
+    "fare",
+    "plan",
+    "quotes",
+    "reminders",
+    "request",
+    "ride",
+    "size",
+    "time",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "AirportRide",
+  "documentationUrl": "https://airport-ride.magicteams.ai/",
+  "supportUrl": "https://airport-ride.magicteams.ai/support",
+  "privacyPolicyUrl": "https://airport-ride.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://airport-ride.magicteams.ai/terms"
+}

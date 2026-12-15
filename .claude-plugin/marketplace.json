@@ -1,0 +1,14 @@
+{
+  "name": "airportride",
+  "description": "AirportRide: Plan rides to the airport.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "airportride",
+      "source": "./",
+      "description": "Plan rides to the airport: plan departure time, size vehicle, estimate typical fare, compare fare quotes, draft ride request, ride reminders."
+    }
+  ]
+}
