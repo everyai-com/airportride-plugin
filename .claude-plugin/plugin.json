@@ -1,6 +1,6 @@
 {
   "name": "airportride",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan rides to the airport: plan departure time, size vehicle, estimate typical fare, compare fare quotes, draft ride request, ride reminders.",
   "author": {
     "name": "Magicteams AI"
